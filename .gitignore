@@ -1,0 +1,15 @@
+# dependencies
+/node_modules
+
+# expo
+.expo/
+*.jks
+*.p12
+*.key
+*.pem
+*.keystore
+.env
+.DS_Store
+# local development
+/android/build/
+/ios/build/
