@@ -4,6 +4,7 @@ export default function RootLayout() {
   return (
     <Stack screenOptions={
       {
+        headerShown:false,
         headerStyle: {
           backgroundColor:'blue',
         },
@@ -13,7 +14,7 @@ export default function RootLayout() {
         },
       }
     }>
-      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+      <Stack.Screen name="(drawer)" />
     </Stack>
   );
 }
